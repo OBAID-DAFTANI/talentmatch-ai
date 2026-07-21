@@ -1,0 +1,29 @@
+# ===== Secrets — NEVER commit these =====
+.env
+.env.local
+**/.env
+**/.env.local
+
+# ===== Node (backend + frontend) =====
+node_modules/
+**/node_modules/
+dist/
+build/
+*.log
+npm-debug.log*
+
+# ===== Python (ai-service) =====
+venv/
+**/venv/
+__pycache__/
+**/__pycache__/
+*.pyc
+
+# ===== Uploaded files (resumes etc.) — user data, not code =====
+backend/uploads/*
+!backend/uploads/.gitkeep
+
+# ===== OS / editor junk =====
+.DS_Store
+Thumbs.db
+.vscode/
